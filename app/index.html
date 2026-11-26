@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123524">
+<title>Maple &amp; Main — Household Budget</title>
+<meta name="description" content="Maple &amp; Main is the Alvarez family's household budget: track spending, plan monthly budgets, save toward goals and never miss a bill. Works fully offline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">🍁</span>
+    <span class="brand-text"><strong>Maple &amp; Main</strong><small>Household Budget · The Alvarez Family</small></span>
+  </div>
+  <nav class="mainnav" aria-label="Main navigation">
+    <a href="#/" data-route="dashboard">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/goals" data-route="goals">Savings Goals</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+    <a href="#/reports" data-route="reports">Reports</a>
+  </nav>
+  <div class="topbar-right">
+    <span class="month-pill" id="month-pill">November 2026</span>
+    <button class="reset-btn" id="reset-data" type="button" title="Restore the November 2026 example data">Reset demo data</button>
+  </div>
+</header>
+<main id="app" class="page" aria-live="polite"></main>
+<footer class="site-footer">
+  <p>Maple &amp; Main — a household budget that runs entirely in your browser. Your data never leaves this device; it is stored in localStorage and you can reset it any time.</p>
+  <p class="fineprint">Demo snapshot: November 2026 · All figures in US dollars · Fictional Alvarez family example data.</p>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
